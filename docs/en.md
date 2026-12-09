@@ -1,9 +1,11 @@
 # Visual Crossing for Gladys
 
-**Unofficial** connector, not affiliated with Visual Crossing Corporation. It makes **Visual Crossing** the weather
+**Unofficial** connector. It makes **Visual Crossing** the weather
 provider of Gladys: current conditions, 24-hour and 8-day forecasts (Visual Crossing gives 15 days, Gladys keeps
 8), and the active alerts of the location. The weather widget, the assistant and the weather-alert scene triggers
 of Gladys use it directly.
+
+Visual Crossing and its logo are trademarks of Visual Crossing Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Visual Crossing Corporation.
 
 > This integration was **never tested with a real account**: it is written from the official documentation of the
 > Visual Crossing Timeline Weather API. Feedback is welcome.

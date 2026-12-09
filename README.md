@@ -3,7 +3,9 @@
 **Unofficial** [Gladys Assistant](https://gladysassistant.com) external integration: makes
 [Visual Crossing](https://www.visualcrossing.com/) the weather provider of Gladys (manifest type `weather`):
 current conditions, 24 hours, 8 days and the active alerts, in metric or US units, with your own Visual Crossing
-API key. Not affiliated with Visual Crossing Corporation.
+API key.
+
+Visual Crossing and its logo are trademarks of Visual Crossing Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Visual Crossing Corporation.
 
 > **Never tested with a real account**: written from the official documentation of the Timeline Weather API.
 

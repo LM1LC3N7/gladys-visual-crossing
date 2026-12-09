@@ -38,6 +38,7 @@
   yellow/moderate/watch, orange/severe/warning, else minor ("Red Flag" is not
   red).
 - `elements` restricts the answer to the fields used (smaller, same cost).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = header image of https://www.visualcrossing.com (wp-content/uploads/2025/06/VCLogo_1.png, unmodified); no press kit found; https://www.visualcrossing.com/weather-service-terms/ has no logo restriction (it only says Visual Crossing may list customers' logos). Owner read: Visual Crossing Corporation (footer).
 
 ## Before announcing
 

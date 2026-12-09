@@ -13,3 +13,7 @@ Weather data provided by Visual Crossing (<https://www.visualcrossing.com/>),
 under the terms of the user's own Visual Crossing account. "Visual Crossing" is
 a name of Visual Crossing Corporation, used here only to say which service the
 integration talks to.
+
+## Trademarks
+
+Visual Crossing and its logo are trademarks of Visual Crossing Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Visual Crossing Corporation.

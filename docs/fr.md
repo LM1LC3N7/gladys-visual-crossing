@@ -1,9 +1,11 @@
 # Visual Crossing pour Gladys
 
-Connecteur **non officiel**, sans lien avec Visual Crossing Corporation. Il fait de **Visual Crossing** le
+Connecteur **non officiel**. Il fait de **Visual Crossing** le
 fournisseur météo de Gladys : conditions actuelles, prévisions sur 24 heures et 8 jours (Visual Crossing en donne
 15, Gladys en garde 8), et les alertes en cours du lieu. Le widget météo, l'assistant et les déclencheurs de scène
 d'alerte météo de Gladys s'en servent directement.
+
+Visual Crossing et son logo sont des marques de Visual Crossing Corporation. Cette intégration est non officielle, sans lien avec Visual Crossing Corporation ni approuvée par Visual Crossing Corporation.
 
 > Cette intégration n'a **jamais été testée avec un vrai compte** : elle est écrite d'après la documentation
 > officielle de la Timeline Weather API de Visual Crossing. Les retours sont les bienvenus.
